@@ -1,6 +1,6 @@
 # Luma Photo Editor
 
-Double-click [Luma.html](Luma.html) to open the editor in Chrome. It works offline, keeps your photos on your computer, and leaves the originals untouched.
+Double-click [index.html](index.html) to open the editor in Chrome. It works offline, keeps your photos on your computer, and leaves the originals untouched.
 
 ## Edit a photo
 
