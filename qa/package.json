@@ -1,7 +1,0 @@
-{
-  "dependencies": {
-    "@fontsource-variable/inter": "^6.0.1",
-    "lucide": "^1.96.0",
-    "playwright-core": "^1.66.1"
-  }
-}
